@@ -11,8 +11,9 @@ class MainLocators:
     ingredient_bun = (By.XPATH, ".//p[text()='Флюоресцентная булка R2-D3']")
     ingredient_sum = (By.XPATH, ".//ul/a/div/p")
 
-    details_ingredient = (By.XPATH, ".//h1[text()='Детали ингредиента']")
-    close_details = (By.XPATH, ".//button[@class='Modal_modal__close_modified__3V5XS Modal_modal__close__TnseK']")
+    details_ingredient = (By.XPATH, ".//h2[text()='Детали ингредиента']")
+    details = (By.XPATH, ".//div[@class='Modal_modal__contentBox__sCy8X pt-10 pb-15']/parent::div")
+    close_details = (By.XPATH, ".//div[@class='Modal_modal__contentBox__sCy8X pt-10 pb-15']/following-sibling::button")
     close_num_order = (By.XPATH, ".//div[@class='Modal_modal__contentBox__sCy8X pt-30 pb-30']/following-sibling::button")
 
     load_order = (By.XPATH, ".//img[@class='Modal_modal__loading__3534A']")

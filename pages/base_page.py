@@ -14,7 +14,7 @@ class BasePage:
 
     @allure.step('Ожидание пока элемент скроется')
     def wait_for_element_not_clickable(self, locator, timeout=10):
-        WebDriverWait(self.driver, timeout).until(EC.invisibility_of_element_located(locator))
+        return WebDriverWait(self.driver, timeout).until(EC.invisibility_of_element_located(locator))
 
     @allure.step('Скролл до элемента')
     def scroll_for_element(self, locator, timeout=10):

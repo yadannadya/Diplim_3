@@ -23,14 +23,14 @@ class TestFunctionality:
     def test_click_on_ingrid(self, driver):
         main = MainPage(driver)
         main.click_on_ingredient()
-        assert main.wait_details 
+        assert main.wait_details()
 
     @allure.title('Детали Ингридиентов закрываются на крестик')
     def test_close_details_on_close_button(self, driver):
         main = MainPage(driver)
         main.click_on_ingredient()
         main.click_close_details()
-        assert main.wait_for_close_details_not_clickable
+        assert main.wait_for_details_ingredient_close()
 
     @allure.title('После добавления ингридиента в заказ его счетчик увеличивается')
     def test_add_ingredient(self, driver):

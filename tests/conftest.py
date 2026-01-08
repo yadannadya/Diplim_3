@@ -38,5 +38,4 @@ def auth(driver, register_user_and_delete):
     main.click_button_account()
     login.auth(register_user_and_delete["email"], register_user_and_delete["password"])
 
-    return 
-
+    return driver

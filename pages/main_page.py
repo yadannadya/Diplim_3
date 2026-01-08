@@ -22,9 +22,9 @@ class MainPage(BasePage):
     def wait_h1_burger_constructor(self):
         return self.wait_for_element(MainLocators.h1_burger_constructor)
     
-    @allure.step('Ожидание что кнопка закрыть детали скроется')
-    def wait_for_close_details_not_clickable(self):
-        return self.wait_for_element_not_clickable(MainLocators.close_details)
+    @allure.step('Ожидание что окно детали заказа скроется')
+    def wait_for_details_ingredient_close(self):
+        return self.wait_for_element_not_clickable(MainLocators.details)
     
     @allure.step('Ожидание что номер заказа 9999 скроется')
     def wait_for_order_9999_not_clickable(self):
